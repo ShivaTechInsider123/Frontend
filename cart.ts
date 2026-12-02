@@ -1,3 +1,6 @@
 type student = {
-    name:string
+    name:string,
+    age:number,
+    address:string
 }
+
