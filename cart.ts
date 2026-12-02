@@ -1,0 +1,3 @@
+type student = {
+    name:string
+}
